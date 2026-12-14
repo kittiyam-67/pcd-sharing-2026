@@ -12,7 +12,6 @@ body{margin:0;display:flow-root;min-height:100vh;position:relative;overflow-x:hi
 .stars{position:fixed;inset:0;z-index:0;pointer-events:none}
 .stars i{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff6cf;box-shadow:0 0 6px #ffe9a0;animation:tw 3s ease-in-out infinite}
 @keyframes tw{50%{opacity:.15}}
-/* side light strings + corner decor */
 .vlights{position:fixed;top:0;bottom:0;width:22px;display:flex;flex-direction:column;justify-content:space-around;align-items:center;z-index:1;pointer-events:none}
 .vlights::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:2px;background:#0b1f10}
 .vlights.l{left:8px}.vlights.r{right:8px}
@@ -23,7 +22,6 @@ body{margin:0;display:flow-root;min-height:100vh;position:relative;overflow-x:hi
 @keyframes blink{50%{opacity:.35;box-shadow:none}}
 .side{position:fixed;bottom:0;z-index:1;pointer-events:none;font-size:clamp(44px,5vw,90px);line-height:1;filter:drop-shadow(0 6px 8px rgba(0,0,0,.4))}
 .side.l{left:34px}.side.r{right:34px}.side span{display:block}
-/* main card */
 main{position:relative;z-index:2;max-width:900px;margin:70px auto 40px;padding:24px;background:rgba(255,252,243,.94);border:3px solid var(--gold);border-radius:22px;
  box-shadow:0 0 0 6px rgba(255,255,255,.6),0 0 0 9px var(--gold),0 18px 50px rgba(0,0,0,.45)}
 .garland{position:absolute;left:-14px;right:-14px;top:-40px;height:58px;z-index:3;pointer-events:none;filter:drop-shadow(0 4px 4px rgba(0,0,0,.3));
@@ -39,19 +37,16 @@ main{position:relative;z-index:2;max-width:900px;margin:70px auto 40px;padding:2
 .holly.bl{left:-30px;bottom:-26px;transform:rotate(20deg)}.holly.br{right:-30px;bottom:-26px;transform:scaleX(-1) rotate(20deg)}
 .bow{position:absolute;left:50%;top:-34px;transform:translateX(-50%);z-index:5;font-size:54px;pointer-events:none;filter:drop-shadow(0 4px 4px rgba(0,0,0,.35))}
 .gifts{position:absolute;left:50%;bottom:-24px;transform:translateX(-50%);z-index:4;font-size:clamp(26px,3.6vh,40px);letter-spacing:6px;white-space:nowrap;pointer-events:none}
-/* title */
 .title{padding:1.2vh 10px 1.4vh;margin:0 0 14px;border-radius:18px;border:4px solid var(--gold);box-shadow:0 0 0 4px var(--r);background:radial-gradient(ellipse at center,#fffef8,#fff3d4)}
 .t-main{font-weight:900;letter-spacing:.06em;font-size:clamp(34px,8vh,96px);line-height:1.05;text-shadow:0 3px 0 var(--gold),0 6px 10px rgba(0,0,0,.18)}
 .t-badge{display:inline-block;margin:.6vh 0;padding:.3vh 28px;border-radius:999px;background:linear-gradient(135deg,#e1c064,var(--gold),#a9842a);color:#fff;font-weight:800;font-size:clamp(18px,3.4vh,40px);box-shadow:0 0 0 3px #fff,0 0 0 5px var(--gold)}
 .t-sub{color:var(--r);font-weight:800;letter-spacing:.08em;font-size:clamp(15px,3vh,36px)}
-/* panels */
 .panel{position:relative;overflow:hidden;background:rgba(255,255,255,.96);border:2px solid #e3c776;border-radius:22px;padding:24px 18px 20px;margin:18px 0;box-shadow:0 4px 14px rgba(0,0,0,.08)}
 .panel::before{content:"";position:absolute;left:0;right:0;top:0;height:10px;background:repeating-linear-gradient(-45deg,#B22222 0 12px,#fff 12px 24px,#1F4D2B 24px 36px,#fff 36px 48px)}
 .panel h2{display:inline-block;margin:12px 0 6px;padding:5px 24px;border-radius:999px;background:linear-gradient(135deg,var(--g),var(--g2));color:#fff;box-shadow:0 3px 0 var(--gold);font-size:clamp(20px,2.6vw,30px)}
 .hint{margin:8px 0 14px}
 .small{font-size:15px;color:#4a5a4e}
 .status{min-height:24px;color:var(--r);font-weight:700}
-/* participant buttons */
 .moodgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .moodbtn{font:inherit;display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 4px;background:#fff;border:2px solid #dfc77c;border-radius:18px;cursor:pointer;box-shadow:0 3px 0 var(--gold);color:var(--g)}
 .moodbtn .e{font-size:42px;line-height:1.1}.moodbtn .en{font-weight:800;font-size:17px}.moodbtn .th{font-size:15px;color:var(--r)}
@@ -64,7 +59,6 @@ a{color:var(--g)}
 .float{position:fixed;bottom:0;font-size:55px;pointer-events:none;animation:rise 2.6s ease-out forwards;z-index:20}
 @keyframes rise{to{transform:translateY(-90vh) rotate(20deg);opacity:0}}
 [hidden]{display:none!important}
-/* ===== presenter (projector) ===== */
 body.pres main{max-width:1760px;width:calc(100% - 120px);margin:42px auto 26px;padding:10px 20px 18px}
 body.pres .panel{margin:0 0 14px;padding:10px 20px 14px}
 body.pres .panel h2{margin-top:10px;padding:3px 22px;font-size:clamp(18px,3vh,44px)}
@@ -99,10 +93,9 @@ body.pres #connection{position:fixed;right:64px;bottom:6px;margin:0;font-size:13
  .bauble{--sz:22px!important;--len:18px!important}
 }
 @media(max-width:900px){.vlights,.side{display:none}body.pres main{width:calc(100% - 20px)}.lower{grid-template-columns:1fr}}
-@media(max-width:700px){main{width:calc(100% - 28px);margin:56px auto 36px;padding:18px 12px}.holly{width:62px;height:48px}.bauble{display:none}.moodbtn .e{font-size:36px}.moodbtn .en{font-size:15px}.moodbtn .th{font-size:13px}.reactbtn{font-size:34px;min-width:62px;min-height:60px}.garland{left:-6px;right:-6px}}
+@media(max-width:700px){main{width:calc(100% - 28px);margin:56px auto 36px;padding:18px 12px}.holly{width:62px;height:48px}.bauble{display:none}.moodbtn .e{font-size:36px}.moodbtn .en{font-size:15px}.moodbtn .th{font-size:13px}.reactbtn{font-size:34px;min-width:62px;min-height:60px}.garland{left:-6px;right:-6px}.t-main{font-size:9.5vw;letter-spacing:.02em}.t-sub{font-size:4vw}}
 @media(max-width:360px){.moodgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){.lights i,.vlights i,.bauble,.stars i{animation:none}}
-@media(max-width:700px){.t-main{font-size:9.5vw;letter-spacing:.02em}.t-sub{font-size:4vw}}
 </style></head>
 <body>
 <canvas id="snow" aria-hidden="true"></canvas><div class="stars" id="stars" aria-hidden="true"></div>
@@ -113,7 +106,6 @@ body.pres #connection{position:fixed;right:64px;bottom:6px;margin:0;font-size:13
 <div class="lights bottom" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="bow" aria-hidden="true">🎀</div><div class="gifts" aria-hidden="true">🎁 🍬 🧦 🔔 🧦 🍬 🎁</div>
 <span class="holly bl" aria-hidden="true"></span><span class="holly br" aria-hidden="true"></span>
 <header class="title"><div class="t-main">⭐ PCD SHARING ⭐</div><div class="t-badge">Q4/2026</div><div class="t-sub">🎄 CHRISTMAS &amp; YEAR-END ACTIVITY 🎁</div></header>
-
 <section id="participant">
  <div class="panel"><h2>💖 Mood Check-in</h2><p class="hint">How do you feel about this year? Choose one.</p>
   <div class="moodgrid" id="moods"></div><p class="status" id="moodStatus" aria-live="polite"></p></div>
@@ -122,7 +114,6 @@ body.pres #connection{position:fixed;right:64px;bottom:6px;margin:0;font-size:13
  <p class="small">No name or email needed • One mood vote per anonymous user</p>
  <p><a href="?presenter=1">🖥️ Open Presenter screen</a></p>
 </section>
-
 <section id="presenter" hidden>
  <div class="panel"><h2>💖 Mood Check-in Results</h2><p id="total">Loading...</p><div class="bubbles" id="bubbles"></div></div>
  <div class="lower">
@@ -133,11 +124,10 @@ body.pres #connection{position:fixed;right:64px;bottom:6px;margin:0;font-size:13
 </section>
 <p class="status" id="connection" aria-live="polite">Connecting...</p>
 </main>
-
 <script>
 const cfg={apiKey:"AIzaSyCkrc9ITR2B3j64I1C88Dg6W2eLMkUg5xg",databaseURL:"https://pcd-sharing-q42026-default-rtdb.asia-southeast1.firebasedatabase.app"};
 const MOODS=[{k:"excited",e:"🤩",en:"Excited",th:"ตื่นเต้น"},{k:"proud",e:"🥰",en:"Proud",th:"ภูมิใจ"},{k:"happy",e:"☺️",en:"Happy",th:"มีความสุข"},
- {k:"surprised",e:"😲",en:"Surprised",th:"ประหลาดใจ"},{k:"tired",e:"😴",en:"Tired",th:"เหนื่อย"},{k:"worried",e:"😟",en:"Worried",th:"กังวล"}];
+ {k:"tired",e:"😴",en:"Tired",th:"เหนื่อย"},{k:"worried",e:"😟",en:"Worried",th:"กังวล"},{k:"sad",e:"😢",en:"Sad",th:"เศร้า"}];
 const REACTS=[{k:"tree",e:"🎄"},{k:"santa",e:"🎅"},{k:"gift",e:"🎁"},{k:"snowman",e:"⛄"},{k:"bell",e:"🔔"},{k:"star",e:"🌟"}];
 const moodBy=Object.fromEntries(MOODS.map(m=>[m.k,m])),reactBy=Object.fromEntries(REACTS.map(r=>[r.k,r]));
 const $=id=>document.getElementById(id);
@@ -145,7 +135,6 @@ const presenter=new URLSearchParams(location.search).has('presenter');
 document.body.classList.toggle('pres',presenter);$('participant').hidden=presenter;$('presenter').hidden=!presenter;
 let token,uid,seen=new Set(),firstLoad=true,busy=false,lastSent=0;
 const setStatus=t=>{$('connection').textContent=t};
-
 async function login(){let saved=null;try{saved=JSON.parse(sessionStorage.getItem('pcdAuth')||'null')}catch(e){}
  if(saved&&saved.expires>Date.now()+60000){token=saved.token;uid=saved.uid;return}
  const res=await fetch('https://identitytoolkit.googleapis.com/v1/accounts:signUp?key='+cfg.apiKey,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({returnSecureToken:true})});
@@ -154,8 +143,6 @@ async function login(){let saved=null;try{saved=JSON.parse(sessionStorage.getIte
 async function db(path,method,data){const opt={method:method||'GET'};if(data!==undefined){opt.headers={'Content-Type':'application/json'};opt.body=JSON.stringify(data)}
  const res=await fetch(cfg.databaseURL+'/'+path+'.json?auth='+encodeURIComponent(token),opt);if(!res.ok)throw new Error('Database error '+res.status);return res.json()}
 function floatEmoji(e){const d=document.createElement('div');d.className='float';d.textContent=e;d.style.left=(8+Math.random()*84)+'vw';document.body.appendChild(d);setTimeout(()=>d.remove(),2700)}
-
-/* participant */
 function buildParticipant(){
  MOODS.forEach(m=>{const b=document.createElement('button');b.type='button';b.className='moodbtn';b.dataset.k=m.k;b.setAttribute('aria-label',m.en+' – '+m.th);
   [['e',m.e],['en',m.en],['th',m.th]].forEach(([c,t])=>{const s=document.createElement('span');s.className=c;s.textContent=t;b.appendChild(s)});
@@ -172,8 +159,6 @@ async function vote(m){if(busy)return;busy=true;lockMood(m.k);
 async function react(r){if(Date.now()-lastSent<700)return;lastSent=Date.now();floatEmoji(r.e);
  try{await db('reactions','POST',{r:r.k,uid:uid,at:{'.sv':'timestamp'}});$('reactionStatus').textContent='Sent '+r.e}
  catch(e){$('reactionStatus').textContent='Failed to send: '+e.message}}
-
-/* presenter */
 function el(tag,cls,txt){const e=document.createElement(tag);e.className=cls;if(txt!=null)e.textContent=txt;return e}
 async function refresh(){
  try{
@@ -192,15 +177,12 @@ async function refresh(){
   if(!firstLoad)entries.filter(([k])=>!seen.has(k)).slice(-15).forEach(([,v],i)=>{const r=reactBy[v&&v.r];if(r)setTimeout(()=>floatEmoji(r.e),i*120)});
   seen=new Set(entries.map(x=>x[0]));firstLoad=false;setStatus('🟢 Connected')
  }catch(e){setStatus('⚠️ '+e.message)}}
-
 async function start(){
  if(!presenter)buildParticipant();
  try{await login();setStatus('🟢 Connected');
   if(presenter){await refresh();setInterval(refresh,2000)}else{await checkMood()}}
  catch(e){setStatus('⚠️ Connection failed: '+e.message)}}
 start();
-
-/* stars + background snow */
 (function(){const st=$('stars');for(let i=0;i<40;i++){const e=document.createElement('i');e.style.left=Math.random()*100+'%';e.style.top=Math.random()*100+'%';e.style.animationDelay=(-Math.random()*3)+'s';st.appendChild(e)}
  const c=$('snow'),x=c.getContext('2d'),dpr=Math.min(window.devicePixelRatio||1,2);let W,H;const F=[];
  function size(){W=innerWidth;H=innerHeight;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0)}
